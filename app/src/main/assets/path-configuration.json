@@ -2,5 +2,15 @@
   "settings": {
     "enable_feature_x": true
   },
-  "rules": []
+  "rules": [
+    {
+      "patterns": ["/new$", "/edit$", "/modal", "^/bluetooth/menus(?:\\?.*)?$"],
+      "properties": {
+        "context": "modal",
+        "uri": "hotwire://fragment/web/modal/sheet",
+        "fallback_uri": "hotwire://fragment/web/modal/sheet",
+        "pull_to_refresh_enabled": false
+      }
+    }
+  ]
 }
