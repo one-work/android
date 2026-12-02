@@ -2,6 +2,7 @@
 <resources>
   <color name="color_primary">#1B6AC9</color>
   <color name="color_on_primary">#FFFFFF</color>
+  <color name="bottom_nav_selected">#4A148C</color>
   <color name="white">#FFFFFF</color>
   <color name="black">#000000</color>
   <color name="ic_launcher_background">#1B6AC9</color>

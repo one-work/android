@@ -43,7 +43,7 @@ class OverflowMenuComponent(
 
     toolbar.menu.removeItem(MENU_ITEM_ID)
     val item = toolbar.menu.add(Menu.NONE, MENU_ITEM_ID, Menu.NONE, data.label)
-    item.setIcon(R.drawable.outline_bluetooth_24)
+    item.setIcon(R.drawable.house)
     item.setShowAsAction(MenuItem.SHOW_AS_ACTION_ALWAYS)
 
     toolbar.setOnMenuItemClickListener {

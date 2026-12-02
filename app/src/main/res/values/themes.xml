@@ -5,4 +5,9 @@
     <item name="android:statusBarColor">@android:color/transparent</item>
     <item name="android:navigationBarColor">@android:color/transparent</item>
   </style>
+
+  <style name="Widget.Xcprinter.BottomNavigationView.ActiveIndicator"
+      parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+    <item name="android:color">@android:color/transparent</item>
+  </style>
 </resources>

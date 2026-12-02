@@ -7,7 +7,7 @@ import dev.hotwire.navigation.tabs.HotwireBottomTab
 
 private val home = HotwireBottomTab(
   title = "Home",
-  iconResId = R.drawable.ic_tab_home,
+  iconResId = R.drawable.house,
   configuration = NavigatorConfiguration(
     name = "home",
     navigatorHostId = R.id.home_navigator_host,
